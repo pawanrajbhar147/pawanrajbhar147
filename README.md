@@ -29,7 +29,7 @@ class PawanRajbhar:
     def __init__(self):
         self.name        = "Pawan Rajbhar"
         self.role        = "Business Application Admin"
-        self.location    = "Lucknow, India 🇮🇳"
+        self.location    = "Mumbai, India 🇮🇳"
         self.focus       = ["Data Science", "Data Analytics", "Artificial Intelligence"]
         self.languages   = ["Python", "SQL"]
         self.currently   = "Building intelligent, data-driven solutions"
@@ -111,7 +111,7 @@ me.say_hi()
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=pawanrajbhar147&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=pawanrajbhar147&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pawanrajbhar147&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
